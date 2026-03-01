@@ -1,0 +1,164 @@
+.weather {
+  place-self: center;
+  padding: 40px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 80vw;
+  margin-right: 15vw;
+}
+
+.weather-contents {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.search_bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  width: 60vw;
+  background: #ebfffc;
+  border-radius: 40px;
+  padding: 0 20px;
+  cursor: text;
+}
+
+#weather-search {
+  border: none;
+  outline: none;
+  color: #626262;
+  font-size: 1.2rem;
+  background-color: transparent;
+}
+
+.search_bar img {
+  width: 50px;
+  padding: 15px;
+  border-radius: 50%;
+  background: #ebfffc;
+  cursor: pointer;
+  margin-bottom: 3vw;
+}
+
+.weatherH1 {
+  font-size: 25px;
+  color: #fff;
+}
+
+.current_weather {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8vw;
+  margin-right: 25vw;
+  margin-top: -30px;
+}
+
+.current_weather h1 {
+  width: 100%;
+  margin-bottom: -9vw;
+  margin-top: 5vw;
+  margin-left: 6vw;
+}
+
+.weather_icon {
+  width: 80px;
+}
+
+.temperature {
+  font-size: 30px;
+  line-height: 20px;
+  color: #fff;
+}
+
+.location {
+  font-size: 25px;
+  color: #fff;
+}
+
+.weather_data {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6vw;
+  margin-top: 10px;
+  margin-right: 30vw;
+  color: #fff;
+}
+
+.weather_data h1 {
+  width: 100%;
+  margin-bottom: -9vw;
+  margin-top: 2vw;
+  margin-left: 6vw;
+}
+
+.weather_data col {
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 22px;
+}
+
+.weather_data col span {
+  display: block;
+  font-size: 16px;
+}
+
+.weather_data col img {
+  width: 15px;
+  margin-top: 10px;
+}
+
+.feelslike_icon {
+  width: 50px;
+}
+
+.cloudsImage {
+  width: 60px;
+  margin-top: -20px;
+}
+
+.H1Forecast {
+  margin-bottom: 0;
+  margin-right: 45vw;
+}
+
+.forecast_data {
+  margin-top: 30px;
+  margin-right: 35vw;
+  flex-wrap: wrap;
+  display: flex;
+  color: #fff;
+}
+
+.hourly_forecast {
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  margin-right: 20px;
+  margin-top: 10px;
+  background-color: #607bc5;
+  background-blend-mode: lighten;
+  align-items: center;
+  font-size: 18px;
+  width: 130px;
+}
+
+.hourly_forecast img {
+  width: 80px;
+  margin-top: -20px;
+  margin-bottom: -30px;
+}
+
+.hourly_forecast p:not(:first-child) {
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 23px;
+}
